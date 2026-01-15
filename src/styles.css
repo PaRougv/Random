@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  background: linear-gradient(120deg, #ff9a9e, #fad0c4);
+  font-family: "Segoe UI", sans-serif;
+  overflow: hidden;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.letter {
+  font-size: 1.8rem;
+  max-width: 600px;
+}
+
+.btn {
+  margin-top: 30px;
+  padding: 12px 32px;
+  border-radius: 30px;
+  border: none;
+  font-size: 1.1rem;
+  background: white;
+  color: #ff6b81;
+  cursor: pointer;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: white;
+  padding: 32px 44px;
+  border-radius: 26px;
+  text-align: center;
+  color: #ff6b81;
+  width: 360px;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.yes-btn {
+  background: #ff6b81;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+}
+
+.no-btn {
+  background: #333;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+  font-weight: 600;
+}
+
+.no-btn:hover {
+  background: #ffccd5;
+  color: #900030;
+}
+
+
+.surprise {
+  background: rgba(255,255,255,0.25);
+  padding: 30px;
+  border-radius: 20px;
+  margin-top: 20px;
+}

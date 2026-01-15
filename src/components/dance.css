@@ -1,0 +1,45 @@
+.dance-stage {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at center, #222 0%, #000 70%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  color: white;
+  z-index: 2000;
+}
+
+.spotlight {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(
+    circle,
+    rgba(255,255,255,0.4) 0%,
+    rgba(255,255,255,0.1) 40%,
+    transparent 70%
+  );
+  border-radius: 50%;
+  filter: blur(10px);
+}
+
+.couple {
+  font-size: 4rem;
+  position: absolute;
+}
+
+.couple.left {
+  left: 35%;
+}
+
+.couple.right {
+  right: 35%;
+}
+
+.caption {
+  position: absolute;
+  bottom: 15%;
+  font-size: 1.4rem;
+  color: #ffb6c1;
+}
